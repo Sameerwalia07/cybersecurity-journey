@@ -13,7 +13,7 @@
 - The basic components that make up a firewall rule.
 - Rule directionality (inbound, outbound, forward).
 - How Windows Defender Firewall works and how to create custom rules.
-- Common Linux firewall tools
+- Common Linux firewall tools.
 
 ## 🧠 In My Own Words
 
